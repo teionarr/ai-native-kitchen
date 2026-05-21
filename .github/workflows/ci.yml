@@ -126,7 +126,7 @@ jobs:
           echo "✓ docker-compose.yml is valid"
 
       - name: Build image (load locally)
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           push: false
